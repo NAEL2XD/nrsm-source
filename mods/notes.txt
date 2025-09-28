@@ -1,0 +1,6 @@
+ffmpeg -framerate 60 -i %07d.png -c:v libx264 -pix_fmt yuv420p thing.mp4
+
+https://www.shadertoy.com/view/7dSyRc
+
+bamser credit: you know what, idc, make it all of the lyrics of the song psycho pig by fgteev
+dh: we are trying to deal with Bambi's Breaking phone Incident >:\

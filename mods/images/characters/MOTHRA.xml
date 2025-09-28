@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="MOTHRA.png">
+	<!-- Created with Adobe Animate version 22.0.5.191 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="MOTHRA Down0000" x="4" y="4" width="132" height="113"/>
+	<SubTexture name="MOTHRA Down0001" x="4" y="4" width="132" height="113"/>
+	<SubTexture name="MOTHRA Down0002" x="140" y="4" width="132" height="113"/>
+	<SubTexture name="MOTHRA Down0003" x="140" y="4" width="132" height="113"/>
+	<SubTexture name="MOTHRA Down0004" x="276" y="4" width="132" height="113"/>
+	<SubTexture name="MOTHRA Down0005" x="276" y="4" width="132" height="113"/>
+	<SubTexture name="MOTHRA Idle0000" x="412" y="4" width="132" height="113"/>
+	<SubTexture name="MOTHRA Idle0001" x="412" y="4" width="132" height="113"/>
+	<SubTexture name="MOTHRA Idle0002" x="548" y="4" width="132" height="113"/>
+	<SubTexture name="MOTHRA Idle0003" x="548" y="4" width="132" height="113"/>
+	<SubTexture name="MOTHRA Idle0004" x="684" y="4" width="132" height="113"/>
+	<SubTexture name="MOTHRA Idle0005" x="684" y="4" width="132" height="113"/>
+	<SubTexture name="MOTHRA Idle0006" x="548" y="4" width="132" height="113"/>
+	<SubTexture name="MOTHRA Idle0007" x="548" y="4" width="132" height="113"/>
+	<SubTexture name="MOTHRA Left0000" x="820" y="4" width="132" height="113"/>
+	<SubTexture name="MOTHRA Left0001" x="820" y="4" width="132" height="113"/>
+	<SubTexture name="MOTHRA Left0002" x="4" y="121" width="132" height="113"/>
+	<SubTexture name="MOTHRA Left0003" x="4" y="121" width="132" height="113"/>
+	<SubTexture name="MOTHRA Left0004" x="140" y="121" width="132" height="113"/>
+	<SubTexture name="MOTHRA Left0005" x="140" y="121" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissDown0000" x="276" y="121" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissDown0001" x="276" y="121" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissDown0002" x="412" y="121" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissDown0003" x="412" y="121" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissDown0004" x="548" y="121" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissDown0005" x="548" y="121" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissLeft0000" x="684" y="121" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissLeft0001" x="684" y="121" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissLeft0002" x="820" y="121" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissLeft0003" x="820" y="121" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissLeft0004" x="4" y="238" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissLeft0005" x="4" y="238" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissRight0000" x="140" y="238" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissRight0001" x="140" y="238" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissRight0002" x="276" y="238" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissRight0003" x="276" y="238" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissRight0004" x="412" y="238" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissRight0005" x="412" y="238" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissUp0000" x="548" y="238" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissUp0001" x="548" y="238" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissUp0002" x="684" y="238" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissUp0003" x="684" y="238" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissUp0004" x="820" y="238" width="132" height="113"/>
+	<SubTexture name="MOTHRA MissUp0005" x="820" y="238" width="132" height="113"/>
+	<SubTexture name="MOTHRA Right0000" x="4" y="355" width="132" height="113"/>
+	<SubTexture name="MOTHRA Right0001" x="4" y="355" width="132" height="113"/>
+	<SubTexture name="MOTHRA Right0002" x="140" y="355" width="132" height="113"/>
+	<SubTexture name="MOTHRA Right0003" x="140" y="355" width="132" height="113"/>
+	<SubTexture name="MOTHRA Right0004" x="276" y="355" width="132" height="113"/>
+	<SubTexture name="MOTHRA Right0005" x="276" y="355" width="132" height="113"/>
+	<SubTexture name="MOTHRA Up0000" x="412" y="355" width="132" height="113"/>
+	<SubTexture name="MOTHRA Up0001" x="412" y="355" width="132" height="113"/>
+	<SubTexture name="MOTHRA Up0002" x="548" y="355" width="132" height="113"/>
+	<SubTexture name="MOTHRA Up0003" x="548" y="355" width="132" height="113"/>
+	<SubTexture name="MOTHRA Up0004" x="684" y="355" width="132" height="113"/>
+	<SubTexture name="MOTHRA Up0005" x="684" y="355" width="132" height="113"/>
+</TextureAtlas>

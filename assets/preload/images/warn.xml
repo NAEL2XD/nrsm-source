@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="warn.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="warn0000" x="0" y="38" width="173" height="36" frameX="-3" frameY="0" frameWidth="183" frameHeight="35"/>
+	<SubTexture name="warn0001" x="0" y="0" width="174" height="38" frameX="-2" frameY="2" frameWidth="183" frameHeight="35"/>
+	<SubTexture name="warn0002" x="0" y="74" width="172" height="34" frameX="-3" frameY="-1" frameWidth="183" frameHeight="35"/>
+</TextureAtlas>

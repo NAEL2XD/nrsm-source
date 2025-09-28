@@ -1,0 +1,107 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-90,
+				-308
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				-65,
+				-190
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [
+				-117,
+				-321
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				-63,
+				-290
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right"
+		},
+		{
+			"offsets": [
+				-154,
+				-308
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [
+				-134,
+				-310
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "Shoot",
+			"indices": [],
+			"name": "attack"
+		}
+	],
+	"vocals_file": "",
+	"losing_colors": [
+		255,
+		80,
+		0
+	],
+	"no_antialiasing": false,
+	"image": "characters/anthony 2",
+	"shake_duration": 0,
+	"position": [
+		-190,
+		-320
+	],
+	"health_drain": false,
+	"shake_intensity": 0,
+	"healthicon": "anthony",
+	"shake_screen": false,
+	"drain_floor": 0,
+	"flip_x": false,
+	"healthbar_colors": [
+		140,
+		60,
+		0
+	],
+	"drain_amount": 0,
+	"camera_position": [
+		60,
+		270
+	],
+	"sing_duration": 6.1,
+	"noteskin": null,
+	"winning_colors": [
+		255,
+		80,
+		0
+	],
+	"scale": 0.999999999999999
+}

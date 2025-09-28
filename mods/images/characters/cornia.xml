@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="cornia.png">
+<SubTexture name="idle0000" x="469" y="0" width="483" height="761" frameX="-583" frameY="-207" frameWidth="1488" frameHeight="1191" />
+<SubTexture name="idle0001" x="1368" y="0" width="478" height="754" frameX="-584" frameY="-211" frameWidth="1488" frameHeight="1191" />
+<SubTexture name="idle0002" x="2313" y="709" width="326" height="596" frameX="-614" frameY="-303" frameWidth="1488" frameHeight="1191" />
+<SubTexture name="idle0003" x="1456" y="840" width="324" height="580" frameX="-603" frameY="-313" frameWidth="1488" frameHeight="1191" />
+<SubTexture name="left0000" x="0" y="1573" width="1241" height="655" frameX="-158" frameY="-326" frameWidth="1488" frameHeight="1191" />
+<SubTexture name="left0001" x="1846" y="0" width="1109" height="709" frameX="-290" frameY="-271" frameWidth="1488" frameHeight="1191" />
+<SubTexture name="left0002" x="408" y="840" width="1048" height="726" frameX="-351" frameY="-254" frameWidth="1488" frameHeight="1191" />
+<SubTexture name="right0000" x="0" y="2228" width="487" height="537" frameX="-663" frameY="-371" frameWidth="1488" frameHeight="1191" />
+<SubTexture name="right0001" x="1674" y="1573" width="443" height="557" frameX="-657" frameY="-349" frameWidth="1488" frameHeight="1191" />
+<SubTexture name="right0002" x="1241" y="1573" width="433" height="562" frameX="-653" frameY="-342" frameWidth="1488" frameHeight="1191" />
+<SubTexture name="up0000" x="0" y="0" width="469" height="840" frameX="-538" frameY="-111" frameWidth="1488" frameHeight="1191" />
+<SubTexture name="up0001" x="952" y="0" width="416" height="761" frameX="-563" frameY="-189" frameWidth="1488" frameHeight="1191" />
+<SubTexture name="up0002" x="0" y="840" width="408" height="733" frameX="-561" frameY="-216" frameWidth="1488" frameHeight="1191" />
+<SubTexture name="down0000" x="1846" y="709" width="467" height="622" frameX="-586" frameY="-273" frameWidth="1488" frameHeight="1191" />
+<SubTexture name="down0001" x="2117" y="1573" width="439" height="553" frameX="-574" frameY="-311" frameWidth="1488" frameHeight="1191" />
+<SubTexture name="down0002" x="487" y="2228" width="439" height="523" frameX="-562" frameY="-342" frameWidth="1488" frameHeight="1191" />
+</TextureAtlas>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Joolboy_V2.png">
+<SubTexture name="idle0000" x="0" y="0" width="218" height="258" frameX="-249" frameY="-320" frameWidth="600" frameHeight="600" />
+<SubTexture name="idle0001" x="218" y="0" width="217" height="262" frameX="-246" frameY="-316" frameWidth="600" frameHeight="600" />
+<SubTexture name="idle0002" x="435" y="0" width="219" height="268" frameX="-235" frameY="-310" frameWidth="600" frameHeight="600" />
+<SubTexture name="idle0003" x="0" y="268" width="220" height="268" frameX="-234" frameY="-310" frameWidth="600" frameHeight="600" />
+<SubTexture name="up0000" x="220" y="268" width="215" height="291" frameX="-246" frameY="-289" frameWidth="600" frameHeight="600" />
+<SubTexture name="up0001" x="435" y="268" width="215" height="286" frameX="-249" frameY="-294" frameWidth="600" frameHeight="600" />
+<SubTexture name="down0000" x="0" y="559" width="235" height="230" frameX="-243" frameY="-349" frameWidth="600" frameHeight="600" />
+<SubTexture name="down0001" x="235" y="559" width="231" height="246" frameX="-239" frameY="-333" frameWidth="600" frameHeight="600" />
+<SubTexture name="left0000" x="466" y="559" width="217" height="269" frameX="-184" frameY="-309" frameWidth="600" frameHeight="600" />
+<SubTexture name="left0001" x="0" y="828" width="214" height="269" frameX="-197" frameY="-308" frameWidth="600" frameHeight="600" />
+<SubTexture name="right0000" x="214" y="828" width="219" height="265" frameX="-272" frameY="-318" frameWidth="600" frameHeight="600" />
+<SubTexture name="right0001" x="433" y="828" width="224" height="260" frameX="-255" frameY="-322" frameWidth="600" frameHeight="600" />
+</TextureAtlas>

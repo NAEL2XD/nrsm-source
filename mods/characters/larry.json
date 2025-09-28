@@ -1,0 +1,96 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle"
+		}
+	],
+	"vocals_file": "",
+	"losing_colors": [
+		13,
+		199,
+		0
+	],
+	"no_antialiasing": false,
+	"image": "characters/larry",
+	"shake_duration": 0,
+	"position": [
+		-140,
+		280
+	],
+	"health_drain": false,
+	"shake_intensity": 0,
+	"healthicon": "larry",
+	"shake_screen": false,
+	"drain_floor": 0.05,
+	"flip_x": false,
+	"healthbar_colors": [
+		13,
+		199,
+		0
+	],
+	"drain_amount": 0.01,
+	"camera_position": [
+		70,
+		130
+	],
+	"sing_duration": 4,
+	"noteskin": null,
+	"winning_colors": [
+		13,
+		199,
+		0
+	],
+	"scale": 1
+}

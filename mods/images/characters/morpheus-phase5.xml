@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="morpheus-phase5.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle0000" x="862" y="0" width="862" height="716" frameX="-320" frameY="-178" frameWidth="1500" frameHeight="1000"/>
+	<SubTexture name="idle0001" x="0" y="0" width="862" height="719" frameX="-318" frameY="-173" frameWidth="1500" frameHeight="1000"/>
+	<SubTexture name="idle0002" x="3590" y="0" width="701" height="728" frameX="-398" frameY="-186" frameWidth="1500" frameHeight="1000"/>
+	<SubTexture name="idle0003" x="3590" y="728" width="701" height="728" frameX="-405" frameY="-186" frameWidth="1500" frameHeight="1000"/>
+	<SubTexture name="left0000" x="641" y="1440" width="882" height="600" frameX="-58" frameY="-330" frameWidth="1500" frameHeight="1000"/>
+	<SubTexture name="left0001" x="0" y="2276" width="878" height="599" frameX="-64" frameY="-332" frameWidth="1500" frameHeight="1000"/>
+	<SubTexture name="left0002" x="1525" y="2875" width="773" height="643" frameX="-179" frameY="-282" frameWidth="1500" frameHeight="1000"/>
+	<SubTexture name="left0003" x="748" y="2875" width="777" height="644" frameX="-179" frameY="-279" frameWidth="1500" frameHeight="1000"/>
+	<SubTexture name="down0000" x="0" y="2875" width="748" height="684" frameX="-343" frameY="-313" frameWidth="1500" frameHeight="1000"/>
+	<SubTexture name="down0001" x="0" y="3559" width="742" height="685" frameX="-346" frameY="-308" frameWidth="1500" frameHeight="1000"/>
+	<SubTexture name="down0002" x="2298" y="2875" width="659" height="621" frameX="-379" frameY="-287" frameWidth="1500" frameHeight="1000"/>
+	<SubTexture name="down0003" x="3590" y="2819" width="666" height="619" frameX="-372" frameY="-291" frameWidth="1500" frameHeight="1000"/>
+	<SubTexture name="up0000" x="2367" y="0" width="611" height="864" frameX="-483" frameY="-56" frameWidth="1500" frameHeight="1000"/>
+	<SubTexture name="up0001" x="2978" y="0" width="612" height="859" frameX="-484" frameY="-61" frameWidth="1500" frameHeight="1000"/>
+	<SubTexture name="up0002" x="1724" y="0" width="643" height="835" frameX="-464" frameY="-81" frameWidth="1500" frameHeight="1000"/>
+	<SubTexture name="up0003" x="0" y="1440" width="641" height="836" frameX="-463" frameY="-78" frameWidth="1500" frameHeight="1000"/>
+	<SubTexture name="right0000" x="0" y="719" width="796" height="721" frameX="-462" frameY="-221" frameWidth="1500" frameHeight="1000"/>
+	<SubTexture name="right0001" x="796" y="719" width="786" height="715" frameX="-464" frameY="-223" frameWidth="1500" frameHeight="1000"/>
+	<SubTexture name="right0002" x="3590" y="2136" width="679" height="683" frameX="-464" frameY="-195" frameWidth="1500" frameHeight="1000"/>
+	<SubTexture name="right0003" x="3590" y="1456" width="688" height="680" frameX="-465" frameY="-195" frameWidth="1500" frameHeight="1000"/>
+</TextureAtlas>

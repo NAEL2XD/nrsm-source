@@ -1,0 +1,52 @@
+SCRAPPED! This will never be worked on
+
+here's the code for it:
+package;
+
+class Language {
+    static var storage:String = "";
+
+    public static function getStringLang(name:String, ?args:Array<String>):String {
+        if (storage == "") {
+            storage = File.getContent('assets/data/lang/${ClientPrefs.language.toLowerCase()}.txt');
+        }
+
+        for (ln in storage.split("\n")) {
+            ln = ln.split("//")[0];
+
+            if (ln.startsWith(name)) {
+                ln = ln.substr(name.length+1, ln.length).replace("\\n", "\n");
+                var splits:Array<String> = ln.split("{}");
+                var ret:String = splits[0];
+
+                if (splits.length != 1) {
+                    ret = "";
+                    var i:Int = 0;
+                    for (spl in splits) {
+                        ret += '${spl}${args[i]}';
+                        i++;
+                    }
+                }
+
+                return ret;
+            }
+        }
+
+        return "";
+    }
+}
+
+// Comments starting with // automatically ignores it
+// gj.user=Hello // returns hello
+// gj.pass={} // {} means argument required.
+
+gj.logInHelper=Your GameJolt Username\n\n\n\nYour GameJolt Token\n\n\n\nNOTE: This is only used for Trophies/Achievements, upon clicking on "Login", it will be saved in the save file and try to log you in!
+gj.loggedIn=LOGGED IN
+gj.stats=STATS
+gj.outdatedTitle=CURRENTLY RUNNING ON A OUTDATED VERSION!
+gj.outdatedDesc=New Version is v{}, You are currently running v{}!\n\nDownload the update by clicking here!
+gj.saveDeletedTitle=Save Data Deleted!
+gj.saveEngineClose=Engine will close in 5 seconds!!
+gj.play=Play
+gj.settings=Settings
+gj.deleteSave=Delete Save

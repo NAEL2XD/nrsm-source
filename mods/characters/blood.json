@@ -1,0 +1,96 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 20,
+			"name": "idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				117,
+				-25
+			],
+			"anim": "singRIGHT",
+			"fps": 20,
+			"name": "right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				70,
+				22
+			],
+			"anim": "singUP",
+			"fps": 20,
+			"name": "up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				156,
+				-132
+			],
+			"anim": "singDOWN",
+			"fps": 20,
+			"name": "down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-21,
+				53
+			],
+			"anim": "singLEFT",
+			"fps": 20,
+			"name": "left",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"losing_colors": [
+		221,
+		0,
+		0
+	],
+	"no_antialiasing": false,
+	"image": "characters/blood",
+	"shake_duration": 0,
+	"position": [
+		-130,
+		0
+	],
+	"health_drain": false,
+	"shake_intensity": 0,
+	"healthicon": "blood",
+	"shake_screen": false,
+	"drain_floor": 0,
+	"flip_x": false,
+	"healthbar_colors": [
+		221,
+		0,
+		0
+	],
+	"drain_amount": 0,
+	"camera_position": [
+		-560,
+		-420
+	],
+	"sing_duration": 6.1,
+	"noteskin": null,
+	"winning_colors": [
+		221,
+		0,
+		0
+	],
+	"scale": 1.8
+}

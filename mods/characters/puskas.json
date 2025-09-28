@@ -1,0 +1,96 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				160,
+				-140
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "iiiidle"
+		},
+		{
+			"offsets": [
+				437,
+				494
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [
+				-343,
+				353
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [
+				202,
+				599
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				-675,
+				-70
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right"
+		}
+	],
+	"losing_colors": [
+		41,
+		41,
+		41
+	],
+	"isPlayer": false,
+	"no_antialiasing": true,
+	"image": "characters/puskas",
+	"shake_duration": 0,
+	"position": [
+		-980,
+		-320
+	],
+	"health_drain": false,
+	"shake_intensity": 0,
+	"healthicon": "puskas",
+	"shake_screen": false,
+	"drain_floor": 0,
+	"flip_x": false,
+	"healthbar_colors": [
+		41,
+		41,
+		41
+	],
+	"drain_amount": 0,
+	"camera_position": [
+		-130,
+		-770
+	],
+	"sing_duration": 6.1,
+	"noteskin": null,
+	"winning_colors": [
+		41,
+		41,
+		41
+	],
+	"scale": 2
+}

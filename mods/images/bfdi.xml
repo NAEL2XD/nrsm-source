@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="bfdi.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="opened0000" x="0" y="1392" width="1004" height="543" frameX="2" frameY="2" frameWidth="1000" frameHeight="539"/>
+	<SubTexture name="opened0001" x="0" y="0" width="1004" height="823" frameX="2" frameY="1" frameWidth="1000" frameHeight="820"/>
+	<SubTexture name="opened0002" x="0" y="823" width="1004" height="569" frameX="2" frameY="2" frameWidth="1000" frameHeight="565"/>
+	<SubTexture name="opened0003" x="1937" y="0" width="1004" height="533" frameX="2" frameY="2" frameWidth="1000" frameHeight="529"/>
+	<SubTexture name="opened0004" x="1937" y="533" width="1004" height="512" frameX="2" frameY="2" frameWidth="1000" frameHeight="508"/>
+	<SubTexture name="opened0005" x="1937" y="1045" width="1004" height="484" frameX="2" frameY="2" frameWidth="1000" frameHeight="480"/>
+	<SubTexture name="opened0006" x="1004" y="0" width="933" height="771" frameX="-27" frameY="-2" frameWidth="1000" frameHeight="778"/>
+	<SubTexture name="opened0007" x="0" y="1935" width="1004" height="459" frameX="2" frameY="2" frameWidth="1000" frameHeight="455"/>
+	<SubTexture name="closed0000" x="1937" y="1529" width="739" height="257" frameX="2" frameY="2" frameWidth="735" frameHeight="253"/>
+</TextureAtlas>

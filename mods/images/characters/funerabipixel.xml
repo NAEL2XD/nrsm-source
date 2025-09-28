@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="funerabipixel.png">
+<SubTexture name="funerabi idle0000" x="1560" y="1436" width="600" height="497" frameX="-624" frameY="-526" frameWidth="1554" frameHeight="1149" />
+<SubTexture name="funerabi idle0001" x="625" y="1436" width="552" height="531" frameX="-652" frameY="-510" frameWidth="1554" frameHeight="1149" />
+<SubTexture name="funerabi idle0002" x="738" y="756" width="431" height="675" frameX="-618" frameY="-386" frameWidth="1554" frameHeight="1149" />
+<SubTexture name="funerabi idle0003" x="0" y="0" width="330" height="756" frameX="-635" frameY="-285" frameWidth="1554" frameHeight="1149" />
+<SubTexture name="funerabi left0000" x="1169" y="756" width="431" height="671" frameX="-444" frameY="-360" frameWidth="1554" frameHeight="1149" />
+<SubTexture name="funerabi left0001" x="1033" y="0" width="395" height="698" frameX="-480" frameY="-333" frameWidth="1554" frameHeight="1149" />
+<SubTexture name="funerabi left0002" x="657" y="0" width="376" height="719" frameX="-503" frameY="-312" frameWidth="1554" frameHeight="1149" />
+<SubTexture name="funerabi right0000" x="0" y="1436" width="625" height="565" frameX="-650" frameY="-383" frameWidth="1554" frameHeight="1149" />
+<SubTexture name="funerabi right0001" x="1973" y="0" width="595" height="617" frameX="-650" frameY="-330" frameWidth="1554" frameHeight="1149" />
+<SubTexture name="funerabi right0002" x="1428" y="0" width="545" height="694" frameX="-648" frameY="-306" frameWidth="1554" frameHeight="1149" />
+<SubTexture name="funerabi up0000" x="330" y="0" width="327" height="725" frameX="-590" frameY="-266" frameWidth="1554" frameHeight="1149" />
+<SubTexture name="funerabi up0001" x="395" y="756" width="343" height="679" frameX="-595" frameY="-313" frameWidth="1554" frameHeight="1149" />
+<SubTexture name="funerabi up0002" x="0" y="756" width="395" height="680" frameX="-577" frameY="-314" frameWidth="1554" frameHeight="1149" />
+<SubTexture name="funerabi down0000" x="1177" y="1436" width="383" height="513" frameX="-609" frameY="-528" frameWidth="1554" frameHeight="1149" />
+<SubTexture name="funerabi down0001" x="1973" y="617" width="355" height="570" frameX="-622" frameY="-470" frameWidth="1554" frameHeight="1149" />
+<SubTexture name="funerabi down0002" x="1600" y="756" width="346" height="666" frameX="-628" frameY="-367" frameWidth="1554" frameHeight="1149" />
+</TextureAtlas>
